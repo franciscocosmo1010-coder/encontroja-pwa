@@ -1,0 +1,7 @@
+cd /caminho/da/pasta/EncontroJa_PWA
+git init
+git add .
+git commit -m "PWA EncontroJá"
+git branch -M main
+git remote add origin https://github.com/<seu-usuario>/encontroja-pwa.git
+git push -u origin main
